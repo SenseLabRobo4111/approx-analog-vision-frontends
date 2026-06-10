@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+
+# Environments / IDE / OS
+.venv/
+.env
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Datasets and large outputs (host separately)
+data/
+outputs/
+*.pt
+*.ply
+*.npy
+
+# Local scratch
+notebooks/

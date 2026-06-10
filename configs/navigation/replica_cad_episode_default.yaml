@@ -1,0 +1,23 @@
+dataset:
+  dataset_name: replica_cad
+  scene_dataset_config_file: data/scenes/replica_cad/replicaCAD.scene_dataset_config.json
+  scene_id: apt_1
+
+camera:
+  width: 320
+  height: 240
+  hfov_deg: 90.0
+  sensor_height_m: 1.25
+
+sampling:
+  seed: 7
+  num_episodes: 8
+  min_geodesic_distance_m: 3.0
+  max_geodesic_distance_m: 12.0
+  reference_path_step_m: 0.25
+  max_sampling_attempts: 2000
+  largest_island_only: true
+
+output:
+  dataset_root: data/habitat_episodes/replica_cad
+  overwrite: false

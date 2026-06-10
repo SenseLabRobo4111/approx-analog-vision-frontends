@@ -1,0 +1,25 @@
+name: approx-nav
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - cmake>=3.22
+  - setuptools>=68
+  - wheel
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - opencv
+  - pillow
+  - imageio
+  - pyyaml
+  - omegaconf
+  - scikit-image
+  - tqdm
+  - jupyterlab
+  - ipykernel
+  - pip:
+      - einops
